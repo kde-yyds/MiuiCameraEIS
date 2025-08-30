@@ -10,8 +10,7 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.PixelLauncherBlur"
-        tools:targetApi="35">
+        tools:targetApi="32">
 
         <!-- Xposed Module Declaration - MOVED INSIDE <application> -->
         <meta-data
@@ -19,7 +18,7 @@
             android:value="true" />
         <meta-data
             android:name="xposeddescription"
-            android:value="Adds blur effect to Pixel Launcher app transitions" />
+            android:value="Force enable EIS in miui camera" />
         <meta-data
             android:name="xposedminversion"
             android:value="54" />

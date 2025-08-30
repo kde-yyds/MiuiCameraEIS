@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'me.kdeyyds.pixellauncherblur'
+    namespace 'me.kdeyyds.miuicameraeis'
     compileSdk 34
 
     defaultConfig {
-        applicationId "me.kdeyyds.pixellauncherblur"
+        applicationId "me.kdeyyds.miuicameraeis"
         minSdk 35
         targetSdk 35
         versionCode 1

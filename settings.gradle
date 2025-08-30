@@ -20,5 +20,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "PixelLauncherBlur"
+rootProject.name = "MiuiCameraEIS"
 include ':app'
